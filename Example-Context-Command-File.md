@@ -1,4 +1,5 @@
-This piece of code can be used for any kind of context command within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Commands and in corresponding subfolder like Global. By default enabled variable is set to false. To make context command for a message change `.setType(ApplicationCommandType.User)` to `.setType(ApplicationCommandType.Message)`.
+This piece of code can be used for any kind of context command within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Commands and in corresponding subfolder like Global. By default enabled variable is set to false.
+To make context command for a message change `.setType(ApplicationCommandType.User)` to `.setType(ApplicationCommandType.Message)`.
 
 ```
 const { ContextMenuCommandBuilder, ApplicationCommandType } = require('discord.js');
