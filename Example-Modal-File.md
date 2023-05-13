@@ -1,5 +1,6 @@
-This piece of code can be used for any kind of modal within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Modals. By default `enabled` variable is set to false.
-
+This piece of code can be used for any kind of modal within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Modals.
+***
+**NOTE**: By default `enabled` variable is set to false.
 ```
 const { ModalBuilder, TextInputBuilder, TextInputStyle, ActionRowBuilder } = require('discord.js');
 const log = require('../../Addons/Logger');
