@@ -1,5 +1,6 @@
-This piece of code can be used for any kind of slash command within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Commands and in corresponding subfolder like Global. By default `enabled` variable is set to false.
-
+This piece of code can be used for any kind of slash command within the project, just make sure the very top consts are pointing to correct directory. File with this code has to be created in the Interaction/Commands and in corresponding subfolder like Global.
+***
+**NOTE**: By default `enabled` variable is set to false.
 ```
 const { SlashCommandBuilder } = require('@discordjs/builders');
 const log = require('../../../Addons/Logger');
