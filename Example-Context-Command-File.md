@@ -22,14 +22,14 @@ module.exports = {
         .setType(ApplicationCommandType.User)
         .setDefaultMemberPermissions(PermissionFlagsBits.Administrator),
 
-    async execute(interaction, message) {
+    async execute(interaction, arg) {
         try {
 
             // Create reply to defer the command execution.
             const reply = await interaction.reply({ content: `${EmojiEnums.LOADING} Preparing reseponse...`, ephemeral: true });
 
             // Log with interaction arguments.
-            log.debug('Arguments:', message);
+            log.debug('Arguments:', arg);
 
             // Fake delay to appear as if the bot is doing something 😂
             await new Promise((resolve) => setTimeout(resolve, 1000));
